@@ -24,3 +24,14 @@ The entire micro-spring and calibration assembly is isolated inside a micro-seal
 ---
 
 By integrating these three pillars, the **YGR Fluid-Flex Hinge** offers a theoretical solution capable of extending the operational lifespan of foldable devices to over 5 years of active, real-world use.
+
+## Hinge Cross-Section Diagram
+
+```text
+[ Outer Screen Chassis ]
+----------------------------------------------------------------------
+   ||===>> (Hydro-Cushion Dielectric Fluid / Jelly Medium)
+   ||   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   ||     O  O  O  O  O  O  O  O  <====== Calibration Bend (Copper)
+----------------------------------------------------------------------
+[ Main Device Chassis ]
